@@ -1,0 +1,176 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* NEXWindowsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* NEXWindowsApp.swift */; };
+		A10000000000000000000002 /* VMConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* VMConfiguration.swift */; };
+		A10000000000000000000003 /* VMEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* VMEngine.swift */; };
+		A10000000000000000000004 /* VMSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* VMSetupView.swift */; };
+		A10000000000000000000005 /* LocalISOStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* LocalISOStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* NEXWindowsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NEXWindowsApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* VMConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMConfiguration.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* VMEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMEngine.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* VMSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMSetupView.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* LocalISOStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalISOStore.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* NEXWindows.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NEXWindows.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000002 /* iOS */,
+				D10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000000000000000000002 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* NEXWindowsApp.swift */,
+				B10000000000000000000002 /* VMConfiguration.swift */,
+				B10000000000000000000003 /* VMEngine.swift */,
+				B10000000000000000000004 /* VMSetupView.swift */,
+				B10000000000000000000005 /* LocalISOStore.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (B10000000000000000000006 /* NEXWindows.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E10000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* NEXWindowsApp.swift in Sources */,
+				A10000000000000000000002 /* VMConfiguration.swift in Sources */,
+				A10000000000000000000003 /* VMEngine.swift in Sources */,
+				A10000000000000000000004 /* VMSetupView.swift in Sources */,
+				A10000000000000000000005 /* LocalISOStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		F10000000000000000000001 /* NEXWindows */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G10000000000000000000002 /* Build configuration list for PBXNativeTarget "NEXWindows" */;
+			buildPhases = (
+				E10000000000000000000001 /* Sources */,
+				C10000000000000000000001 /* Frameworks */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = NEXWindows;
+			productName = NEXWindows;
+			productReference = B10000000000000000000006 /* NEXWindows.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		H10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {F10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; };
+			};
+			buildConfigurationList = G10000000000000000000001 /* Build configuration list for PBXProject "NEXWindows" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (F10000000000000000000001 /* NEXWindows */,);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		I10000000000000000000001 /* Debug project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos; };
+			name = Debug;
+		};
+		I10000000000000000000002 /* Release project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos; };
+			name = Release;
+		};
+		I10000000000000000000003 /* Debug target */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NEXWindows;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexi.NEXWindows;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		I10000000000000000000004 /* Release target */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NEXWindows;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexi.NEXWindows;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G10000000000000000000001 /* Build configuration list for PBXProject "NEXWindows" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (I10000000000000000000001 /* Debug project */, I10000000000000000000002 /* Release project */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G10000000000000000000002 /* Build configuration list for PBXNativeTarget "NEXWindows" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (I10000000000000000000003 /* Debug target */, I10000000000000000000004 /* Release target */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = H10000000000000000000001 /* Project object */;
+}
