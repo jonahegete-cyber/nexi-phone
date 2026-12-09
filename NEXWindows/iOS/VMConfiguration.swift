@@ -1,6 +1,6 @@
 import Foundation
 
-enum WindowsVersion: String, CaseIterable, Identifiable {
+enum WindowsVersion: String, CaseIterable, Identifiable, Codable {
     case windows11 = "Windows 11"
     case windows10 = "Windows 10"
 
